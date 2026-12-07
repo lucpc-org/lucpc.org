@@ -121,7 +121,7 @@ export default function App() {
             </div>
           </div>
         </div>
-        <img src="https://s6.imgcdn.dev/tmpSK.jpg" alt="Club members at the 2023 Mid-Atlantic Regional" className="rounded-lg hidden lg:block lg:w-[600px]"/>
+        <img src="/images/tryouts_2023.jpg" alt="Club members at the 2023 tryouts" className="rounded-lg hidden lg:block lg:w-[600px]"/>
       </div>
       
 
